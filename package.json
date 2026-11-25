@@ -1,0 +1,21 @@
+{
+  "name": "smartclass-qr-renew",
+  "version": "1.0.0",
+  "private": true,
+  "description": "上传已过期的课堂签到二维码，改写时间戳并生成新二维码（纯前端，离线可用）",
+  "keywords": [
+    "qrcode",
+    "jsqr",
+    "timestamp",
+    "canvas"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/run.mjs",
+    "test:browser": "node build.mjs && node test/browser-test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
