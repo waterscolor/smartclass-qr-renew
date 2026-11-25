@@ -31,15 +31,25 @@ stamp_new = stamp_old + 10¹² ms  ≈  stamp_old + 31.69 年
 
 ## 快速开始
 
-### 直接使用
-
-打开 `dist/index.html` 即可（双击本地文件，或访问部署好的页面）。页面自包含全部依赖，断网也能运行。
-
-### 从源码构建
+### 本地使用
 
 ```bash
-node build.mjs        # 产出 dist/index.html（内联 CSS/JS/依赖）
-node test/run.mjs     # 22 项规则与回环测试
+node build.mjs        # 产出 dist/index.html
+```
+
+然后双击 `dist/index.html` 即可。产物是自包含的单文件，可以单独拷贝给别人、也可以放在任意静态服务器上，断网同样能运行。
+
+### 在线部署
+
+仓库自带 GitHub Actions 工作流（`.github/workflows/pages.yml`）：推送到 `main` 后会自动构建、跑测试、发布到 GitHub Pages。
+
+首次使用时需在仓库 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。
+
+### 从源码开发
+
+```bash
+node test/run.mjs               # 22 项规则与回环测试
+node test/browser-test.mjs      # 无头浏览器集成测试（可选）
 ```
 
 构建与测试**不需要 `npm install`**——解码库（jsQR）与生成库（qrcode-generator）已 vendor 进仓库。
