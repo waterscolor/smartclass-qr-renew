@@ -4,6 +4,8 @@
 
 **纯前端 · 单文件 · 零外部请求 · 图片不出本机**
 
+**在线使用：https://waterscolor.github.io/smartclass-qr-renew/**
+
 ---
 
 ## 这个工具做了什么
